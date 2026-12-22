@@ -1,0 +1,1568 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh"><generator uri="https://jekyllrb.com/" version="3.5.2">Jekyll</generator><link href="feed.xml" rel="self" type="application/atom+xml" /><link href="./" rel="alternate" type="text/html" hreflang="zh" /><updated>2026-12-22T03:39:12+00:00</updated><id>/</id><title type="html">欧阳Boy_Petter's Blog</title><subtitle>个人GitHub博客.</subtitle><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><entry><title type="html">成长型应用：从工具到行动</title><link href="blog/2025/06/20/growth-app-concept/" rel="alternate" type="text/html" title="成长型应用：从工具到行动" /><published>2025-06-20T00:00:00+00:00</published><updated>2025-06-20T00:00:00+00:00</updated><id>/blog/2025/06/20/growth-app-concept</id><content type="html" xml:base="/blog/2025/06/20/growth-app-concept/">&lt;h2 id=&quot;heading-什么是成长型应用&quot;&gt;什么是成长型应用？&lt;/h2&gt;
+
+&lt;p&gt;在传统的应用开发中，我们往往专注于做一个&quot;工具&quot;——功能完善、界面美观、操作流畅。但我发现了一个问题：&lt;strong&gt;工具本身并不能保证用户会持续使用，更不能保证用户会因此而成长。&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;经过深入思考，我提出了一个新的产品理念：&lt;strong&gt;成长型应用 = 认知 + 工具 =&amp;gt; 行动&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;这不仅仅是一个应用，而是一套完整的解决方案：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;认知&lt;/strong&gt;：帮助用户理解问题本质，学习解决方法&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;工具&lt;/strong&gt;：提供具体可操作的功能支持&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;行动&lt;/strong&gt;：引导用户持续实践，形成习惯&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;heading-为什么要做成长型应用&quot;&gt;为什么要做成长型应用？&lt;/h2&gt;
+
+&lt;h3 id=&quot;heading-从个人困境说起&quot;&gt;从个人困境说起&lt;/h3&gt;
+
+&lt;p&gt;最近我从阿里离职，开始新的探索。回顾两年前的独立开发经历，我意识到一个问题：&lt;strong&gt;做应用不等于做产品，更不等于解决真正的用户需求。&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;那时我开发了多个Mac应用，但除了一个AI管理工具有不错的下载量外，其他都反响平平。原因很简单——我只是在做&quot;我觉得有趣&quot;的应用，而不是解决用户真正需要的问题。&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-普遍存在的成长困境&quot;&gt;普遍存在的成长困境&lt;/h3&gt;
+
+&lt;p&gt;在重新思考产品方向时，我发现自己面临着一些反复出现的问题：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;想要早起，但总是睡不着&lt;/li&gt;
+  &lt;li&gt;想要锻炼，但总是没有动力&lt;/li&gt;
+  &lt;li&gt;想要学习，但总是没有时间&lt;/li&gt;
+  &lt;li&gt;有很多计划，但总是缺乏行动&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;这让我意识到：&lt;strong&gt;这些困境可能不只是我一个人面临的，而是很多人共同的成长障碍。&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;传统的应用可能会给你一个任务管理工具、一个习惯追踪器，但它们很难帮你理解为什么你总是无法坚持，也很难给你持续行动的动力。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-成长型应用的产品逻辑&quot;&gt;成长型应用的产品逻辑&lt;/h2&gt;
+
+&lt;h3 id=&quot;heading-核心理念解决问题而非提供功能&quot;&gt;核心理念：解决问题，而非提供功能&lt;/h3&gt;
+
+&lt;p&gt;传统应用开发思路：&lt;/p&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;发现功能需求 → 开发工具 → 用户下载使用
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;成长型应用思路：&lt;/p&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;识别成长问题 → 分析问题本质 → 设计认知+工具的解决方案 → 引导用户持续行动
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;heading-三个发展阶段&quot;&gt;三个发展阶段&lt;/h3&gt;
+
+&lt;p&gt;&lt;strong&gt;初期：管理好自己的生活&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;作息调整、饮食管理、运动习惯&lt;/li&gt;
+  &lt;li&gt;重点：建立基础的生活节奏&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;中期：创造和分享价值&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;技能提升、知识管理、目标达成&lt;/li&gt;
+  &lt;li&gt;重点：提升个人能力和影响力&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;后期：帮助他人成长&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;社区建设、经验传授、共同进步&lt;/li&gt;
+  &lt;li&gt;重点：从个人成长到助人成长&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-成长型应用的特点&quot;&gt;成长型应用的特点&lt;/h3&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;直接接触认知&lt;/strong&gt;：不只是提供工具，更要传递解决问题的思维方式&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;增强行动力&lt;/strong&gt;：通过合理的激励机制和引导，让用户愿意并能够持续行动&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;记录成长轨迹&lt;/strong&gt;：帮助用户看到自己的进步，积累成长经验&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2 id=&quot;heading-我的产品定位&quot;&gt;我的产品定位&lt;/h2&gt;
+
+&lt;h3 id=&quot;heading-目标用户&quot;&gt;目标用户&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;有成长意愿但经常半途而废的人&lt;/li&gt;
+  &lt;li&gt;明白道理但难以持续行动的人&lt;/li&gt;
+  &lt;li&gt;希望建立良好习惯和生活节奏的人&lt;/li&gt;
+  &lt;li&gt;追求自我提升和价值创造的人&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-价值主张&quot;&gt;价值主张&lt;/h3&gt;
+
+&lt;p&gt;&lt;strong&gt;我们不只是做工具，我们要做成长的伙伴。&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;通过&quot;认知+工具 =&amp;gt; 行动&quot;的产品逻辑，帮助用户：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;理解问题的根本原因&lt;/li&gt;
+  &lt;li&gt;掌握科学的解决方法&lt;/li&gt;
+  &lt;li&gt;获得持续行动的动力&lt;/li&gt;
+  &lt;li&gt;建立可持续的成长习惯&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-产品愿景&quot;&gt;产品愿景&lt;/h3&gt;
+
+&lt;p&gt;&lt;strong&gt;让每个人都能成为更好的自己&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;我相信，当我用自己的产品解决了自己的成长问题后，也能帮助有同样困境的用户。最终，我们会聚集一群有着相似经历和目标的人，共同成长，互相支持。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-下一步计划&quot;&gt;下一步计划&lt;/h2&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;从自身需求出发&lt;/strong&gt;：先用产品解决我自己的作息、习惯、学习等问题&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;验证产品逻辑&lt;/strong&gt;：观察&quot;认知+工具 =&amp;gt; 行动&quot;是否真的有效&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;收集用户反馈&lt;/strong&gt;：寻找有相似困境的早期用户，不断优化产品&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;建立成长社区&lt;/strong&gt;：让用户不只是使用产品，更要互相激励和支持&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;hr /&gt;
+
+&lt;p&gt;&lt;strong&gt;你是否也有类似的成长困境？你觉得&quot;认知+工具 =&amp;gt; 行动&quot;这个思路怎么样？欢迎留言分享你的想法！&lt;/strong&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;如果你对成长型应用感兴趣，或者想要一起探讨个人成长的话题，欢迎关注我的后续分享。我会记录自己用产品解决问题的全过程，也希望能帮助到有同样需求的朋友。&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2 id=&quot;heading-附图文&quot;&gt;附：图文&lt;/h2&gt;
+
+&lt;style&gt;
+.iframe-container {
+    position: relative;
+    width: 100%;
+}
+.toggle-fullscreen {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border: none;
+    border-radius: 4px;
+    padding: 5px;
+    cursor: pointer;
+    z-index: 99999999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+}
+.toggle-fullscreen svg {
+    width: 20px;
+    height: 20px;
+}
+.fullscreen-iframe {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 999999999;
+    background: white;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    max-height: none !important;
+    min-height: 100vh !important;
+}
+&lt;/style&gt;
+
+&lt;div class=&quot;iframe-container&quot;&gt;
+    &lt;button class=&quot;toggle-fullscreen&quot; onclick=&quot;toggleFullscreen()&quot; title=&quot;切换全屏&quot;&gt;
+        &lt;svg id=&quot;maximize-icon&quot; viewBox=&quot;0 0 24 24&quot; style=&quot;display: block;&quot;&gt;
+            &lt;path d=&quot;M3 3h7v7H3V3zm11 0h7v7h-7V3zm0 11h7v7h-7v-7zm-11 0h7v7H3v-7z&quot; stroke=&quot;currentColor&quot; fill=&quot;none&quot; stroke-width=&quot;2&quot; /&gt;
+        &lt;/svg&gt;
+        &lt;svg id=&quot;minimize-icon&quot; viewBox=&quot;0 0 24 24&quot; style=&quot;display: none;&quot;&gt;
+            &lt;path d=&quot;M3 11h7V4H3v7zm11 0h7V4h-7v7zm0 11h7v-7h-7v7zm-11 0h7v-7H3v7z&quot; stroke=&quot;currentColor&quot; fill=&quot;none&quot; stroke-width=&quot;2&quot; /&gt;
+        &lt;/svg&gt;
+    &lt;/button&gt;
+    &lt;iframe id=&quot;content-frame&quot; name=&quot;zone-content&quot; frameborder=&quot;0&quot; src=&quot;/blog/plan/growth-app/index.html&quot; onload=&quot;if(!this.classList.contains(&amp;quot;fullscreen-iframe&amp;quot;)){this.style.height=Math.max(this.contentWindow.document.body.scrollHeight,this.contentWindow.document.documentElement.scrollHeight,1000) - 100 +&amp;quot;px&amp;quot;;}&quot; style=&quot;width:100%;min-height: 700px;border:0px;padding:0px;margin:0px;&quot;&gt;
+    &lt;/iframe&gt;
+&lt;/div&gt;
+&lt;script&gt;
+function toggleFullscreen() {
+    const frame = document.getElementById('content-frame');
+    const maximizeIcon = document.getElementById('maximize-icon');
+    const minimizeIcon = document.getElementById('minimize-icon');
+    
+    if (frame.classList.contains('fullscreen-iframe')) {
+        // 退出全屏
+        frame.classList.remove('fullscreen-iframe');
+        maximizeIcon.style.display = 'block';
+        minimizeIcon.style.display = 'none';
+        
+        // 恢复原来的高度
+        frame.style.height = Math.max(frame.contentWindow.document.body.scrollHeight, 
+                                     frame.contentWindow.document.documentElement.scrollHeight, 
+                                     1000) - 100 + &quot;px&quot;;
+        document.body.style.overflow = 'auto'; // 恢复页面滚动
+        
+        // 恢复显示外部页面的header
+        try {
+            if (window.parent &amp;&amp; window.parent.document) {
+                const parentHeaders = window.parent.document.querySelectorAll('header');
+                parentHeaders.forEach(header =&gt; {
+                    header.style.display = '';
+                });
+                
+                // 恢复父页面的布局和样式
+                const parentBody = window.parent.document.body;
+                if (parentBody) {
+                    parentBody.style.overflow = '';
+                    parentBody.style.paddingTop = '';
+                }
+            }
+        } catch (e) {
+            console.log('无法访问父页面元素', e);
+        }
+    } else {
+        // 进入全屏
+        frame.classList.add('fullscreen-iframe');
+        maximizeIcon.style.display = 'none';
+        minimizeIcon.style.display = 'block';
+        
+        // 强制设置高度为100vh
+        frame.style.height = '100vh';
+        document.body.style.overflow = 'hidden'; // 防止页面滚动
+        
+        // 隐藏外部页面的header
+        try {
+            if (window.parent &amp;&amp; window.parent.document) {
+                const parentHeaders = window.parent.document.querySelectorAll('header');
+                parentHeaders.forEach(header =&gt; {
+                    header.style.display = 'none';
+                });
+                
+                // 调整父页面的布局，确保内容占满整个屏幕
+                const parentBody = window.parent.document.body;
+                if (parentBody) {
+                    parentBody.style.overflow = 'hidden';
+                    parentBody.style.paddingTop = '0';
+                }
+            }
+        } catch (e) {
+            console.log('无法访问父页面元素', e);
+        }
+    }
+}
+&lt;/script&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="成长型应用" /><category term="产品定位" /><category term="创业思考" /><summary type="html">什么是成长型应用？</summary></entry><entry><title type="html">从做工具到做改变：一次产品复盘</title><link href="blog/2025/06/20/from-tools-to-behavior-change/" rel="alternate" type="text/html" title="从做工具到做改变：一次产品复盘" /><published>2025-06-20T00:00:00+00:00</published><updated>2025-06-20T00:00:00+00:00</updated><id>/blog/2025/06/20/from-tools-to-behavior-change</id><content type="html" xml:base="/blog/2025/06/20/from-tools-to-behavior-change/">&lt;p&gt;这篇不是“离职逆袭”的故事，也不是一份新产品宣言。它更像一次迟到的项目复盘：我做了几个自认为有用的工具，却没有回答一个更基本的问题——用户为什么会在几天后把它忘掉。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-一我做过什么&quot;&gt;一、我做过什么&lt;/h2&gt;
+
+&lt;p&gt;2022 年，我从网易离职，尝试做独立开发。那时 AI 编程工具刚刚兴起，我每天用 Mac 记录想法，便想做一个帮助人整理和回顾成长的 App。&lt;/p&gt;
+
+&lt;p&gt;我原本做后端开发，对客户端和前端并不熟。很多功能是在一次次“提问、复制、调试、再提问”的过程中拼出来的。第一个版本完成时，我很有成就感，随后又做了几个应用。&lt;/p&gt;
+
+&lt;p&gt;我还给工作室写了一句介绍：&lt;strong&gt;“我们致力于做出有趣的应用。”&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;现在回看，这句话暴露了当时最核心的问题。我把“有趣”当成了产品价值，却没有认真确认：它到底帮谁解决了什么问题，用户又为什么会持续使用。&lt;/p&gt;
+
+&lt;p&gt;结果并不意外。除了一个 AI 管理工具有少量下载，其他应用几乎没有反馈。更直接的事实是，我自己也没有把它们用下去。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-二问题不在做出来&quot;&gt;二、问题不在“做出来”&lt;/h2&gt;
+
+&lt;p&gt;从阿里离职后，我原本打算继续做产品。但真正开始行动时，却发现自己不知道下一步该做什么。&lt;/p&gt;
+
+&lt;p&gt;做“有趣的应用”这条路已经被验证过一次；直接问用户想要什么，也不现实。选择变得模糊后，行动也跟着停住了。我做了很多计划，查了不少方向，甚至用 AI 生成过一堆备选方案。计划看起来越来越完整，真正完成的事情却很少。&lt;/p&gt;
+
+&lt;p&gt;与此同时，一个更日常的问题反复出现：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;知道应该早睡，却总是拖到凌晨；&lt;/li&gt;
+  &lt;li&gt;知道应该运动，却迟迟没有开始；&lt;/li&gt;
+  &lt;li&gt;知道应该专注，却不断切换任务；&lt;/li&gt;
+  &lt;li&gt;知道某个方向值得做，却迟迟进入不了状态。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;这些问题的共同点不是“不知道”，而是&lt;strong&gt;知道之后没有发生行动&lt;/strong&gt;。&lt;/p&gt;
+
+&lt;p&gt;我也用过习惯打卡、任务管理、专注计时等工具。它们并不缺功能，有些设计还很好。但大多数只负责提供一个操作入口：按钮在那里，记录方式也在那里，剩下的靠用户自己。&lt;/p&gt;
+
+&lt;p&gt;工具默认了几件事：用户已经理解问题，已经有足够动机，也知道遇到阻力时该怎么调整。可真实情况往往相反。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-三工具之外还缺一段过程&quot;&gt;三、工具之外，还缺一段过程&lt;/h2&gt;
+
+&lt;p&gt;我暂时把这类缺口概括成一个很朴素的链路：&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;理解问题 → 降低行动门槛 → 获得反馈 → 调整下一步&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;很多产品只覆盖了中间的一小段。&lt;/p&gt;
+
+&lt;p&gt;以早起为例。一个闹钟解决的是“什么时候提醒我”，但用户真正卡住的地方可能完全不同：有人睡得晚，有人白天精力分配失衡，有人把早起当成一项孤立的自律任务，还有人只是需要先做一次更现实的作息调整。&lt;/p&gt;
+
+&lt;p&gt;如果产品只给出“明早 7 点提醒”，它并没有处理这些问题。第二天失败后，用户得到的也只是又一次挫败记录。&lt;/p&gt;
+
+&lt;p&gt;所以，比起继续增加功能，我更关心三个设计问题：&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;产品是否帮助用户看清问题&lt;/strong&gt;？不是给一套标准答案，而是让用户知道自己在哪一步卡住。&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;产品是否把行动变得足够小&lt;/strong&gt;？目标越宏大，启动成本越高。很多时候，先完成一个十分钟的小实验，比制定一份完整计划更有效。&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;产品是否能根据结果调整&lt;/strong&gt;？行动失败不等于用户失败。产品需要帮助用户复盘阻力，而不是只留下一个未完成标记。&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;这三个问题合起来，大概就是我目前理解的“工具之外的行动支持”。它不一定需要一个新的应用品类，也不需要一套宏大的方法论。它首先是一种产品约束：不要只交付功能，还要对用户完成一次真实行动负责。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-四这对产品意味着什么&quot;&gt;四、这对产品意味着什么&lt;/h2&gt;
+
+&lt;p&gt;如果沿着这个方向继续做，我希望产品遵守几条更具体的约束。&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;先解决自己的真实问题。&lt;/strong&gt; 如果我自己不愿使用，就不应该假设别人会使用。&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;减少功能数量。&lt;/strong&gt; 每增加一个功能，都要说明它如何帮助用户完成行动，而不是只让界面看起来更完整。&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;衡量行动结果。&lt;/strong&gt; 下载量、停留时长和点击率都重要，但更关键的是用户有没有完成一次真正的改变。&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;允许失败和中断。&lt;/strong&gt; 好的产品应该帮助用户重新开始，而不是用连续打卡制造新的压力。&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;不把方法包装成答案。&lt;/strong&gt; 认知、计划和工具都只是辅助，最终仍要回到具体的人和具体的行动。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;我也越来越觉得，做产品最难的部分不是把功能实现出来。真正的难点是准确理解一个问题的边界：哪些应该由产品解决，哪些需要用户自己决定，哪些根本不适合用软件解决。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-五接下来&quot;&gt;五、接下来&lt;/h2&gt;
+
+&lt;p&gt;我还会继续做自己的产品，但关注点会从“这个应用是否有意思”，转向“它有没有帮助一个人完成一件原本做不到的事”。&lt;/p&gt;
+
+&lt;p&gt;这个标准听起来没有“做出有趣的应用”那么轻松，也更难验证。但它至少更接近产品真正存在的理由。&lt;/p&gt;
+
+&lt;p&gt;过去几个月留下的这些应用、计划和失败记录，不会自动变成经验。只有把它们整理成更清晰的判断，下一次动手时才算真正用上。&lt;/p&gt;
+
+&lt;p&gt;如果你也有过“下载了很多工具，却依然没有开始”的经历，欢迎告诉我：你卡住的是理解问题、开始行动，还是坚持一段时间后的调整？这些具体答案，比任何宏大的产品概念都更有价值。&lt;/p&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="产品设计" /><category term="行为改变" /><category term="独立开发" /><summary type="html">这篇不是“离职逆袭”的故事，也不是一份新产品宣言。它更像一次迟到的项目复盘：我做了几个自认为有用的工具，却没有回答一个更基本的问题——用户为什么会在几天后把它忘掉。</summary></entry><entry><title type="html">寻找我的产品，探索新一代应用的可能性</title><link href="blog/2025/06/19/do-what/" rel="alternate" type="text/html" title="寻找我的产品，探索新一代应用的可能性" /><published>2025-06-19T00:00:00+00:00</published><updated>2025-06-19T00:00:00+00:00</updated><id>/blog/2025/06/19/do-what</id><content type="html" xml:base="/blog/2025/06/19/do-what/">&lt;h2 id=&quot;heading-关于我&quot;&gt;关于我&lt;/h2&gt;
+
+&lt;p&gt;本月初，我从阿里离职了，准备开始新的探索。&lt;/p&gt;
+
+&lt;p&gt;记得两年前，我从网易离职，当时犹豫是否要重新找工作。&lt;/p&gt;
+
+&lt;p&gt;当时 AI 兴起，让我决定尝试做一个独立开发者（为期 6 个月）。
+彼时，我每天在 Mac 上冲浪、记录，慢慢的我想做一个 Mac 应用，帮助人们记录和整理自己的成长。
+我以往的工作基本都是后端网站服务的开发，缺乏前端等软件开发的经验，所以自学是一方面，更多的还是依赖 AI 解答。
+而在那时， AI 只有文本框的交互方式，通过 询问-复制-粘贴-调试-询问-复制-粘贴-调试-…，硬是做出来一个 Mac 应用。&lt;/p&gt;
+
+&lt;p&gt;做出应用是第一步，接下来是发布和推广。
+而发布却让我足足卡了两个多月，一开始我开发的 Mac 应用没有使用沙盒模式，到时诸多限制，无法在 Mac App Store 发布。
+而添加沙盒，很多核心功能确是不能使用了，原版的应用无法发布。
+于是，我又开发了一些其他的应用，由于逐渐的熟练，我也能在一个月内完成一个应用的开发。
+相关应用上线后，确并没有什么反响，彼时，我也沉迷于开发中，并没有做下一步的打算。
+或者说，创建一个应用对于当时的我来说，已经是一个巨大的挑战了，当它完成的时候是很刺激的体验。
+我开始创建一个工作室的网站（&lt;a href=&quot;https://www.zero2you.tech/&quot;&gt;无何有工作室&lt;/a&gt;），用来展示我的作品。
+但我并没有想过要做一个公司，或者说，我并没有想过要做一个产品。我乐此不疲的生产我的作品，但并没有思考它的价值和意义。
+当时我把工作室的主旨对外改成： &lt;strong&gt;我们致力于做出有趣的应用。&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;由于时间节奏和日常节假日的影响，加之我一直在生产 “作品”、中间还去考了心理咨询师、出去旅游了两次，最终翻过年来要开始考虑找工作了。&lt;/p&gt;
+
+&lt;p&gt;最终，应用没有做推广和运营。&lt;/p&gt;
+
+&lt;p&gt;这些应用除了其中一个 AI 相关的（&lt;a href=&quot;https://apps.apple.com/cn/app/z2y-ai-manager/id6479319882?mt=12&quot;&gt;Z2Y AI Manager&lt;/a&gt;）流量当时不错（每周有几百的曝光和几十的下载量），其他的都寥寥无几
+这是一个本地 AI 管理的应用，当时自己在本地部署实验各方的 AI，就把流程封装成了一个应用。&lt;/p&gt;
+
+&lt;p&gt;回忆之前的经历，虽说是一个探索的过程，但是我并没有真正的思考过我想要做什么。
+这个过程让我意识到，做一个应用并不是目的，做出一个有价值的产品才是。
+这一次，我有面临着同样的选择：是继续做一个独立开发者，还是重新找工作。&lt;/p&gt;
+
+&lt;p&gt;我决定以一个创业者的身份去做产品。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-做什么产品&quot;&gt;做什么产品？&lt;/h2&gt;
+
+&lt;p&gt;由于 AI 的进步，产品迭代时间大大缩短，我甚至可以在一天内就能做出一个 MVP。&lt;/p&gt;
+
+&lt;p&gt;但是要做什么产品呢？&lt;/p&gt;
+
+&lt;p&gt;按照我原来的经验，我会去做一个有趣的应用（我自己觉得有趣而已）。
+但是我意识到，这样的产品是市场需求内核的，最终可能不会有用户愿意去使用。&lt;/p&gt;
+
+&lt;p&gt;那我应该去问用户吗？
+这貌似也不是一个好方法。
+而且，我对用户提问你想要一个什么应用，这样未免太莫名其妙了。
+很多时候，用户也不知道自己需要什么。&lt;/p&gt;
+
+&lt;p&gt;这让我陷入了一个困境，我不是现有产品再决定要做什么，非常的被动。
+当选择变得模糊的时候，我发现就会什么都不想做。
+上周，我刚从工作中脱离出来，正是思考的时候。
+后面，我都开始在想 Plan B 了，或者说，是否要去找工作。
+我甚至用 AI 做了很多 Plan B 规划：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.petterobam.cn/blog/plan/e-business/index.html&quot;&gt;技术人员电商创业完全指南&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.petterobam.cn//blog/plan/meituan-muti/美团外卖多元化品类运营指南_0_报告.html&quot;&gt;美团外卖多元化品类运营指南 - 从选品到盈利的全方位攻略&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.petterobam.cn/blog/plan/meituan-waimai/index.html&quot;&gt;美团外卖店运营指南 - 从选品到盈利的全方位攻略&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.petterobam.cn/blog/plan/remote-career-planning/index.html&quot;&gt;Java开发者远程工作职业规划&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.petterobam.cn/blog/plan/write-story/index.html&quot;&gt;AI 网文创作盈利攻略&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.petterobam.cn/blog/plan/self-media/index.html&quot;&gt;互联网技术人的自媒体运营指南&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;每一篇规划都非常详细，分析看起来也非常合理，甚至让人想尝试一下。（这些都有副业属性，后续我可以尝试将结果分享给大家）&lt;/p&gt;
+
+&lt;p&gt;但是，这些都是次要的，或者说是 Plan B，不是主线任务。&lt;/p&gt;
+
+&lt;p&gt;有时候大家有没有发现一个规律，当你很顺的时候，你会觉得一切都很顺利，甚至有些自满。
+当你被卡住的时候，不知道自己想做什么，看似忙忙碌碌却一无所获。&lt;/p&gt;
+
+&lt;p&gt;那段时间，我开始摆烂，刷手机、玩游戏，熬夜，就是不想去思考。
+以至于我的作息比以前更乱了，开始熬夜到凌晨两三点，早上十点起床。
+于是，我又开始自救，我让 AI 帮我做了一个自救计划：&lt;a href=&quot;https://www.petterobam.cn/blog/plan/recover-plan/index.html&quot;&gt;生活重建计划 - 重新掌控你的生活&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;生活作息调整的过程中，我发现有些问题会反复。
+一开始的重建计划是为了调整作息和生活节奏，但我发现有些问题总是无法解决。&lt;/p&gt;
+
+&lt;p&gt;比如说我每天都想要早起，但是总是睡不着。
+我每天都想要锻炼，但是总是没有动力。
+我每天都想要学习，但是总是没有时间。
+我每天都想要工作，但是总是没有灵感。
+我每天都想要做很多事情，但是总是没有行动。
+平时也没有偷懒去做什么，到底时间都去哪里了？
+我开始思考，为什么会有这些问题？这种问题是不是普遍存在的？&lt;/p&gt;
+
+&lt;p&gt;我自己的作息一直都是没有完全完美持续过，比如说早起和早睡。
+标准的作息我想是晚上  10 点半睡觉，早上 6 点半起床。
+早上要晨练（不是锻炼那种），然后一日三餐保证，晚上还要读下书。
+但是，这块的节奏总是会在某个时候被打乱。
+比如说，晚上看了个电影，或者玩了个游戏，或者刷了个视频，或者出去逛了个街。
+然后就会晚睡，第二天就会起不来。
+起不来就会错过晨练，错过早餐，错过读书。
+然后就会觉得自己又浪费了一天，晚上又会晚睡，
+然后又会晚起，形成一个恶性循环。&lt;/p&gt;
+
+&lt;p&gt;如果我强行早起，早上就会很困，精神状态不好。
+精力不佳，做事效率低下，工作也会拖延。
+工作拖延就会导致工作时间变长，晚上就会晚睡。
+晚睡又会导致早上起来更累，形成一个恶性循环。&lt;/p&gt;
+
+&lt;p&gt;于是，最近我在想这个可不可以解决。
+我以前的思路是做一个产品就是用一个应用解决用户的问题，现在看来是不是可以换一个思路，产品不是一个应用，而是一套解决方案。&lt;/p&gt;
+
+&lt;p&gt;我之前一直找不到产品的方向，我可能有一些误区：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;我想找一个命中注定的产品方向。&lt;/li&gt;
+  &lt;li&gt;我想要做一个有意义可以一直做下去的产品。&lt;/li&gt;
+  &lt;li&gt;我想要做一个对别人有益的产品。&lt;/li&gt;
+  &lt;li&gt;必须要多行动、多反馈才能找到产品方向。&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;其实，反过来想想，实际上产品的方向可以这样想：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;做 “现在最想做的的事”。&lt;/li&gt;
+  &lt;li&gt;为自己解决 “现在最想解决的问题”。&lt;/li&gt;
+  &lt;li&gt;了解自己才能了解用户。&lt;/li&gt;
+  &lt;li&gt;产品的价值在于解决问题。&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;我相信我后面的用户里面也有一些和我有同样困境的人，我的产品能帮助他们解决问题。
+我在用我的产品解决了我的一个个问题后，同时应该也达到了自己的目标。
+我相信我后面的用户里面也有一些和我有同样目标的人，我的产品能帮助他们达成目标。
+我相信，最终我的产品会聚集这样一群有相似经历和相似目标的人，大家一起成长、共同交流。&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-产品的方向&quot;&gt;产品的方向&lt;/h2&gt;
+
+&lt;p&gt;由此可以思考：我想要什么？&lt;/p&gt;
+
+&lt;p&gt;最初，我的目标是做一个 Mac 应用，帮助人们记录和整理自己的成长。
+这是一个创作的诉求，也是一个自我表达的诉求。
+期间过程中，我发现我自己有很多问题需要解决。
+我可能要调理我的作息，让我有更多精力去做我想做的事。&lt;/p&gt;
+
+&lt;p&gt;如果把个人诉求和产品诉求结合起来，它可能有这样的递进：&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;初期： 管理好自己的生活。
+    &lt;ul&gt;
+      &lt;li&gt;可能涉及到作息、饮食、锻炼、学习等方面。&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;中期： 我想创造/创作/分享价值。
+    &lt;ul&gt;
+      &lt;li&gt;可能涉及技能提升、知识管理、目标任务管理等方面。&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;后期： 帮助有同样困境的人
+    &lt;ul&gt;
+      &lt;li&gt;可能涉及到社交、社区、传授等方面。&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;额外： 让人们更好地成长。
+    &lt;ul&gt;
+      &lt;li&gt;可能涉及到心理、情感、认知等方面。&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;如果把解决方案和应用结合起来，这样的应用和传统应用不同。
+传统应用开发了一个工具，你可能并不太会使用或者没有动力去使用，因为这个工具并没有让你有使用的欲望。&lt;/p&gt;
+
+&lt;p&gt;工具本身有什么用我们下载的时候就知道，但是如何用怎么用好这个工具，可能就需要一些认知上的提升。
+而结合 认知+工具 =&amp;gt; 行动 的思路，可能会更好地帮助用户去使用这个工具。
+而这些认知是一个个实际的问题转化的，分析出问题的本质，找到解决问题的方案。&lt;/p&gt;
+
+&lt;p&gt;那我要做的产品就是一套个人成长的解决方案，并用带有认知的工具来帮助用户行动。
+而这样的应用，我称之为： 成长型应用。&lt;/p&gt;
+
+&lt;p&gt;初期，我会以自身实际情况为出发点，开发一套个人成长的解决方案。
+期间根据用户诉求和具体问题，开发对应的成长型应用协助用户行动。
+成长型应用目前我想到的特点有：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;可以直接接触认知、学习方法论&lt;/li&gt;
+  &lt;li&gt;可以养成习惯、增强行动力&lt;/li&gt;
+  &lt;li&gt;可以记录成长、积累知识&lt;/li&gt;
+&lt;/ol&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="成长" /><category term="应用开发" /><summary type="html">关于我</summary></entry><entry><title type="html">【转】哈里·布朗的17条金融安全黄金法则</title><link href="blog/2023/09/11/wealth-rule/" rel="alternate" type="text/html" title="【转】哈里·布朗的17条金融安全黄金法则" /><published>2023-09-11T00:00:00+00:00</published><updated>2023-09-11T00:00:00+00:00</updated><id>/blog/2023/09/11/wealth-rule</id><content type="html" xml:base="/blog/2023/09/11/wealth-rule/">&lt;p&gt;原文： &lt;a href=&quot;https://thetaoofwealth.wordpress.com/2013/02/17/harry-brownes-17-golden-rules-of-financial-safety/&quot;&gt;https://thetaoofwealth.wordpress.com/2013/02/17/harry-brownes-17-golden-rules-of-financial-safety/&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;ChatGPT：以下是对文章&quot;Harry Browne’s 17 Golden Rules of Financial Safety&quot;（哈里·布朗的17条金融安全黄金法则）的完整中文总结：&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-你的职业&quot;&gt;你的职业&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则1：你的职业是你财富的来源。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;主要依靠你的职业而不是仅仅依赖投资来积累财富。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-你的财富可能无法替代&quot;&gt;你的财富可能无法替代&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则2：不要假设你可以重新获得你的财富。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;把你现有的财富看作是无法替代的，不要进行不必要的风险投资。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-投资与投机&quot;&gt;投资与投机&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则3：明确投资和投机的区别。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;理解投资是接受市场回报，而投机是试图击败市场。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-预测未来&quot;&gt;预测未来&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则4：没有人能预测未来。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;谨防任何声称能预测市场趋势或经济未来的人。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-投资建议&quot;&gt;投资建议&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则5：没有人能准确并持续地帮你进出投资并获利。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;不要完全依赖投资顾问来确保你的财务安全。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-交易系统&quot;&gt;交易系统&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则6：没有交易系统会在未来像过去那样有效。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;对声称能持续高回报的交易系统持怀疑态度。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-现金操作基础&quot;&gt;现金操作基础&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则7：不要使用杠杆。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;避免使用借来的钱进行投资，以降低风险。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-做出自己的决定&quot;&gt;做出自己的决定&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则8：不要让任何人替你做决定。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;对自己的财务决策负责。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-理解你所做的&quot;&gt;理解你所做的&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则9：不要做任何你不理解的事情。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;只投资于你完全理解的事物。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-多样化&quot;&gt;多样化&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则10：不要依赖任何单一的投资、机构或人来确保你的安全。&lt;/strong&gt;
+    - 多样化你的投资和财务关系。&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-平衡投资组合&quot;&gt;平衡投资组合&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则11：创建一个防弹投资组合以保护自己。&lt;/strong&gt;
+    - 构建一个能够应对各种经济状况的多样化投资组合。&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-投机&quot;&gt;投机&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则12：只用你能承受损失的钱进行投机。&lt;/strong&gt;
+    - 如果你想投机，只使用你能承受损失的钱。&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-国际多样化&quot;&gt;国际多样化&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则13：在你居住的国家之外持有一些资产。&lt;/strong&gt;
+    - 地理多样化以保护自己免受当地经济或政治风险。&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-税收避难&quot;&gt;税收避难&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则14：警惕避税计划。&lt;/strong&gt;
+    - 对那些承诺大幅度减少你税负的计划持谨慎态度。&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-问题&quot;&gt;问题&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则15：提出正确的问题。&lt;/strong&gt;
+    - 对任何投资机会总是要提出相关的问题。&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-享受生活&quot;&gt;享受生活&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则16：用预算享受你的快乐。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;如果你不能享受你的财富，那它就没有价值。建立一个年度可自由支配的预算，这样你可以在不影响未来的前提下，自由地用这些钱去购买汽车、旅行或任何你想要的东西。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-当有疑虑时&quot;&gt;当有疑虑时…&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;法则17：当你对某个行动方案有疑虑时，总是更好地选择安全的一面。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;如果你错过了一个增加财富的机会，很快就会有另一个。但如果你一次性失去了所有积蓄，你可能永远都没有机会再挽回。如果你最终失去了一些东西，让它只是一个失去的机会，而不是宝贵的资本。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;heading-其他观点和生活法则&quot;&gt;其他观点和生活法则&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;安全投资的法则与生活的法则几乎没有什么不同：认识到你生活在一个不确定的世界里，不要期望不可能的事情，不要轻信陌生人。如果你将产生你现有财富的现实态度应用到你的投资中，你就不必担心你会破产。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;这些法则和观点提供了一种全面和务实的方法来管理和保护你的财富。它们强调了谨慎、多样化和自我依赖的重要性，同时也提醒我们要享受生活和保持谦逊。&lt;/p&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="财富" /><category term="规则" /><summary type="html">原文： https://thetaoofwealth.wordpress.com/2013/02/17/harry-brownes-17-golden-rules-of-financial-safety/</summary></entry><entry><title type="html">ChatGPT的Prompt模板总结</title><link href="blog/2023/05/07/gpt-prompt/" rel="alternate" type="text/html" title="ChatGPT的Prompt模板总结" /><published>2023-05-07T00:00:00+00:00</published><updated>2023-05-07T00:00:00+00:00</updated><id>/blog/2023/05/07/gpt-prompt</id><content type="html" xml:base="/blog/2023/05/07/gpt-prompt/">&lt;p&gt;文档不存在&lt;/p&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="ChatGPT" /><category term="Prompt" /><summary type="html">文档不存在</summary></entry><entry><title type="html">【专利】一种自我调控的众包审核装置</title><link href="blog/2022/11/28/patent-2/" rel="alternate" type="text/html" title="【专利】一种自我调控的众包审核装置" /><published>2022-11-28T00:00:00+00:00</published><updated>2022-11-28T00:00:00+00:00</updated><id>/blog/2022/11/28/patent-2</id><content type="html" xml:base="/blog/2022/11/28/patent-2/">&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;专利标题&lt;/th&gt;
+      &lt;th&gt;资源处理方法、介质、装置和计算设备&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;申请号&lt;/td&gt;
+      &lt;td&gt;CN202310664230.7&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;申请日&lt;/td&gt;
+      &lt;td&gt;2023-06-06&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;公开(公告)号&lt;/td&gt;
+      &lt;td&gt;CN116596399A&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;公开(公告)日&lt;/td&gt;
+      &lt;td&gt;2023-08-15&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;发明人&lt;/td&gt;
+      &lt;td&gt;欧阳洁&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;申请人&lt;/td&gt;
+      &lt;td&gt;杭州网易云音乐科技有限公司&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;申请人地址&lt;/td&gt;
+      &lt;td&gt;浙江省杭州市萧山区钱江世纪城奔竞大道353号杭州国际博览中心A座1201室&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;专利权人&lt;/td&gt;
+      &lt;td&gt;杭州网易云音乐科技有限公司&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;当前专利权人&lt;/td&gt;
+      &lt;td&gt;杭州网易云音乐科技有限公司&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;当前专利权人地址&lt;/td&gt;
+      &lt;td&gt;浙江省杭州市萧山区钱江世纪城奔竞大道353号杭州国际博览中心A座1201室&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;代理机构&lt;/td&gt;
+      &lt;td&gt;北京同立钧成知识产权代理有限公司&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;代理人&lt;/td&gt;
+      &lt;td&gt;禹超; 黄健&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;主分类号&lt;/td&gt;
+      &lt;td&gt;G06Q10/0639&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;IPC分类号&lt;/td&gt;
+      &lt;td&gt;G06Q10/0639 ; G06Q10/0631&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;摘要&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;本公开的实施方式提供了一种资源处理方法。该资源处理方法包括：获取目标业务的资源；根据资源和资源对应的分配规则，生成第一数量的待执行任务；向第一数量的第一用户分配待执行任务，以指示第一用户执行待执行任务；响应于待执行任务的多种执行结果的聚类统计结果为第一结果，将第一结果中第一数量对应的执行结果确定为资源的审核结果，第一结果包括多种执行结果中每种执行结果和每种执行结果对应的用户数量。通过对用户的审核行为进行策略和指标把控，调整用户的待执行任务，从而显著地提高了用户对资源进行审核的质量和效率，为用户带来了更好的体验。此外，本公开的实施方式提供了一种介质、装置和计算设备。&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;附图&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/petterobam/picture-bucket/main/vs-code/upload/imgs审核资源池化方法专利信息.png&quot; alt=&quot;审核资源池化方法专利信息&quot; /&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;专利链接： &lt;a href=&quot;https://www.iprdb.com/patent/CN116596399A.html&quot;&gt;https://www.iprdb.com/patent/CN116596399A.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;heading-背景&quot;&gt;背景&lt;/h2&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;前一段时间，个人无聊，依据自己正在做的业务提取了一个专利。
+专利内的内容部分是业务没有时间和精力去实现的，技术含量一般。
+专利已经提交专利局。
+考虑到专利原件由于被 “专业人员” 咬文嚼字到我读起来有点费脑的前提下；
+我还是直接拿出我的专利交底书吧，至少上面是原汁原味的想法。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/petterobam/picture-bucket@main/vs-code/upload/imgs/%E5%8F%91%E6%98%8E%E4%B8%93%E5%88%A9%E4%BA%A4%E5%BA%95%E4%B9%A6%EF%BC%9A%E4%B8%80%E7%A7%8D%E8%87%AA%E6%88%91%E8%B0%83%E6%8E%A7%E7%9A%84%E4%BC%97%E5%8C%85%E5%AE%A1%E6%A0%B8%E8%A3%85%E7%BD%AE_01.png&quot; alt=&quot;发明专利交底书：一种自我调控的众包审核装置_01&quot; /&gt;&lt;/p&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;技术含量一般，可参考。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="专利" /><category term="众包" /><category term="池流转" /><summary type="html">专利标题 资源处理方法、介质、装置和计算设备 申请号 CN202310664230.7 申请日 2023-06-06 公开(公告)号 CN116596399A 公开(公告)日 2023-08-15 发明人 欧阳洁 申请人 杭州网易云音乐科技有限公司 申请人地址 浙江省杭州市萧山区钱江世纪城奔竞大道353号杭州国际博览中心A座1201室 专利权人 杭州网易云音乐科技有限公司 当前专利权人 杭州网易云音乐科技有限公司 当前专利权人地址 浙江省杭州市萧山区钱江世纪城奔竞大道353号杭州国际博览中心A座1201室 代理机构 北京同立钧成知识产权代理有限公司 代理人 禹超; 黄健 主分类号 G06Q10/0639 IPC分类号 G06Q10/0639 ; G06Q10/0631</summary></entry><entry><title type="html">【专利】音乐与创作之物联笔的分析与应用</title><link href="blog/2022/10/27/patent-1/" rel="alternate" type="text/html" title="【专利】音乐与创作之物联笔的分析与应用" /><published>2022-10-27T00:00:00+00:00</published><updated>2022-10-27T00:00:00+00:00</updated><id>/blog/2022/10/27/patent-1</id><content type="html" xml:base="/blog/2022/10/27/patent-1/">&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;专利标题&lt;/th&gt;
+      &lt;th&gt;多媒体数据播放方法、装置、设备及介质&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;申请号&lt;/td&gt;
+      &lt;td&gt;CN202310270412.6&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;申请日&lt;/td&gt;
+      &lt;td&gt;2023-03-14&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;公开(公告)号&lt;/td&gt;
+      &lt;td&gt;CN116405714A&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;公开(公告)日&lt;/td&gt;
+      &lt;td&gt;2023-07-07&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;发明人&lt;/td&gt;
+      &lt;td&gt;欧阳洁&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;申请人&lt;/td&gt;
+      &lt;td&gt;杭州网易云音乐科技有限公司&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;申请人地址&lt;/td&gt;
+      &lt;td&gt;浙江省杭州市萧山区钱江世纪城奔竞大道353号杭州国际博览中心A座1201室&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;专利权人&lt;/td&gt;
+      &lt;td&gt;杭州网易云音乐科技有限公司&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;当前专利权人&lt;/td&gt;
+      &lt;td&gt;杭州网易云音乐科技有限公司&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;当前专利权人地址&lt;/td&gt;
+      &lt;td&gt;浙江省杭州市萧山区钱江世纪城奔竞大道353号杭州国际博览中心A座1201室&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;代理机构&lt;/td&gt;
+      &lt;td&gt;北京博思佳知识产权代理有限公司&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;代理人&lt;/td&gt;
+      &lt;td&gt;董晓盈&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;主分类号&lt;/td&gt;
+      &lt;td&gt;H04N21/258&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;IPC分类号&lt;/td&gt;
+      &lt;td&gt;H04N21/258 ; H04N21/422 ; G16Y20/40 ; G16Y10/70&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;摘要&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;本公开提供了一种多媒体数据播放方法、装置、设备及介质。本公开通过在第一多媒体数据的播放过程中，获取通过目标用户所使用的智能物联设备采集到的传感数据，传感数据是心率数据、血氧数据、生理压力数据和呼吸频率数据这类能够表示用户生理状态的数据，而生理状态和心理状态是相互关联的，以基于传感数据，确定目标用户的目标情绪状态，从而可以在第一多媒体数据与目标情绪状态不匹配的情况下，将当前正在播放的第一多媒体数据切换为与目标情绪状态匹配的第二多媒体数据。通过本公开所提供的方案，可以在多媒体数据的播放过程中，根据用户当前的情绪状态来调整所播放的多媒体数据，提高多媒体数据播放过程的灵活性。&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;附图&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/petterobam/picture-bucket/main/vs-code/upload/imgs物联网音乐心情笔专利信息.png&quot; alt=&quot;物联网音乐心情笔专利信息&quot; /&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;专利链接： &lt;a href=&quot;https://www.iprdb.com/patent/CN116405714A.html&quot;&gt;https://www.iprdb.com/patent/CN116405714A.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;heading-背景&quot;&gt;背景&lt;/h2&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;物联网方向的一个应用。
+专利已经提交专利局。
+考虑到专利原件由于被 “专业人员” 咬文嚼字到我读起来有点费脑的前提下；
+我还是直接拿出我的专利交底书吧，至少上面是原汁原味的想法。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/petterobam/picture-bucket@main/vs-code/upload/imgs/%E5%8F%91%E6%98%8E%E4%B8%93%E5%88%A9%E4%BA%A4%E5%BA%95%E4%B9%A6%EF%BC%9A%E9%9F%B3%E4%B9%90%E4%B8%8E%E5%88%9B%E4%BD%9C%E4%B9%8B%E7%89%A9%E8%81%94%E7%AC%94%E7%9A%84%E5%88%86%E6%9E%90%E4%B8%8E%E5%BA%94%E7%94%A8V2_01.png&quot; alt=&quot;发明专利交底书：音乐与创作之物联笔的分析与应用V2_01&quot; /&gt;&lt;/p&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;感觉技术含量不高，可以参考。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="专利" /><category term="物联" /><summary type="html">专利标题 多媒体数据播放方法、装置、设备及介质 申请号 CN202310270412.6 申请日 2023-03-14 公开(公告)号 CN116405714A 公开(公告)日 2023-07-07 发明人 欧阳洁 申请人 杭州网易云音乐科技有限公司 申请人地址 浙江省杭州市萧山区钱江世纪城奔竞大道353号杭州国际博览中心A座1201室 专利权人 杭州网易云音乐科技有限公司 当前专利权人 杭州网易云音乐科技有限公司 当前专利权人地址 浙江省杭州市萧山区钱江世纪城奔竞大道353号杭州国际博览中心A座1201室 代理机构 北京博思佳知识产权代理有限公司 代理人 董晓盈 主分类号 H04N21/258 IPC分类号 H04N21/258 ; H04N21/422 ; G16Y20/40 ; G16Y10/70</summary></entry><entry><title type="html">【经验】日志框架冲突排查与常规日志依赖梳理</title><link href="blog/2022/03/08/problems-of-logs-conflict-in-maven-project/" rel="alternate" type="text/html" title="【经验】日志框架冲突排查与常规日志依赖梳理" /><published>2022-03-08T00:00:00+00:00</published><updated>2022-03-08T00:00:00+00:00</updated><id>/blog/2022/03/08/problems-of-logs-conflict-in-maven-project</id><content type="html" xml:base="/blog/2022/03/08/problems-of-logs-conflict-in-maven-project/">&lt;h2 id=&quot;heading-背景&quot;&gt;背景&lt;/h2&gt;
+
+&lt;p&gt;一次评论的需求上线，回归预发验证后，上线过程中总是偶发性的发布失败。&lt;/p&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;排查记录，略
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;排包提交清单：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;强制指定 log4j-jcl 版本： 略&lt;/li&gt;
+  &lt;li&gt;新引入包排包： 略&lt;/li&gt;
+  &lt;li&gt;排除老包中 log4j-jcl依赖： 略&lt;/li&gt;
+  &lt;li&gt;全局排除老包中 slf4j-log4j12 依赖： 略&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2 id=&quot;heading-异常结论&quot;&gt;异常结论&lt;/h2&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;1. 迭代过程中引入新的依赖，导致依赖树发生变化
+2. 历史隐藏的日志冲突导致偶发性的日志循环依赖启动异常（回归、预发启动正常，线上机器部分启动正常）
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;本次细节相关&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;jcl-over-slf4j 和 log4j-jcl 不能同时存在，否则容易造成类找不到等问题。
+    &lt;ul&gt;
+      &lt;li&gt;高版本的 log4j-core 拿掉了 log4j-jcl，如果 log4j-core 和 log4j-jcl 不一致，会造成 ClassNotFound
+ &lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/13373471574/cd5a/ade3/d0aa/b57af5803fc2aaec301c62816d1d455a.png&quot; alt=&quot;启动异常&quot; /&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;slf4j-log4j12 和 log4j-slf4j-imp 不能同时存在，否则容易出现循环依赖问题。
+    &lt;ul&gt;
+      &lt;li&gt;多绑定冲突： org.slf4j.spi.LoggerFactoryBinder 接口自己项目中查看实现类有多个
+&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/13372196735/a03a/3569/bf88/4de1fab2121b846af3e6c9f61dc68cd8.png&quot; alt=&quot;启动异常&quot; /&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2 id=&quot;heading-知识点&quot;&gt;知识点&lt;/h2&gt;
+
+&lt;p&gt;常规的日志框架如下，若以 log4j2 为主（绿色部分）：&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/13373396242/7826/3f17/98ae/46b1b674605779ffdcb5d11656846300.png&quot; alt=&quot;日志框架&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;区分 log4j 和 log4j2&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;log4j 主要实现在 log4j:log4j.jar&lt;/li&gt;
+  &lt;li&gt;log4j2 的依赖实现主要在 apache 的 &lt;strong&gt;log4j-api&lt;/strong&gt; 和 &lt;strong&gt;log4j-core&lt;/strong&gt; 两个包内&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;日志接口规范（slf4j）&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;java 日志的通用 api： &lt;strong&gt;slf4j-api&lt;/strong&gt;（Simple Logging Facade for Java）
+    &lt;ul&gt;
+      &lt;li&gt;绑定 slf4j 主要是通过实现 slf4j-api 里面定义的 org.slf4j.spi.LoggerFactoryBinder 接口&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;log4j 绑定 slf4j： &lt;strong&gt;slf4j-log4j12&lt;/strong&gt;（与 5 互斥）&lt;/li&gt;
+  &lt;li&gt;Log4j2 绑定slf4j： &lt;strong&gt;log4j-slf4j-impl&lt;/strong&gt;（与 4 互斥）&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;主日志框架之外的日志框架桥接&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;log4j 的 api 桥接到 Log4j2 输出： &lt;strong&gt;log4j-1.2-api&lt;/strong&gt;
+    &lt;ul&gt;
+      &lt;li&gt;防止有些三方包使用了 log4j，将日志也桥接到 Log4j2&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;log4j 桥接到 slf4j： &lt;strong&gt;log4j-over-slf4j&lt;/strong&gt;&lt;/li&gt;
+  &lt;li&gt;log4j2 桥接到 slf4j： &lt;strong&gt;log4j-to-slf4j&lt;/strong&gt;（如果以 log4j2 实现绑定 slf4j，则不需要桥接）&lt;/li&gt;
+  &lt;li&gt;jcl 桥接到 slf4j： &lt;strong&gt;jcl-over-slf4j&lt;/strong&gt;
+    &lt;ul&gt;
+      &lt;li&gt;jcl 全称为 Jakarta Commons Logging，是 Apache 提供的一个通用日志 API（commons-logging）&lt;/li&gt;
+      &lt;li&gt;commons-logging 可能有两个 jar，分别是 commons-logging: commons-logging 和 org.apache.commons:commons-logging，都需要排掉&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;jul 桥接到 slf4j： &lt;strong&gt;jul-to-slf4j&lt;/strong&gt;
+    &lt;ul&gt;
+      &lt;li&gt;java.util.logging.Logger（JDK）&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2 id=&quot;heading-相关资料&quot;&gt;相关资料&lt;/h2&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;公司日志框架各个包的作用： 公司文档-略&lt;/li&gt;
+  &lt;li&gt;日志框架之间的桥接和依赖： https://codeantenna.com/a/aW5ov78Flk&lt;/li&gt;
+  &lt;li&gt;Jar包冲突检查工具： 公司文档-略&lt;/li&gt;
+  &lt;li&gt;日志输出的疑难杂症： 公司文档-略&lt;/li&gt;
+&lt;/ol&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="日志" /><category term="依赖冲突" /><summary type="html">背景</summary></entry><entry><title type="html">仿TensorFlow懒执行编程和注解自编排</title><link href="blog/2021/12/27/java-like-tensor-flow-to-run/" rel="alternate" type="text/html" title="仿TensorFlow懒执行编程和注解自编排" /><published>2021-12-27T00:00:00+00:00</published><updated>2021-12-27T00:00:00+00:00</updated><id>/blog/2021/12/27/java-like-tensor-flow-to-run</id><content type="html" xml:base="/blog/2021/12/27/java-like-tensor-flow-to-run/">&lt;p&gt;名为【仿TensorFlow懒执行编程和注解自编排】，在我的个人代办里面。
+依稀记得是很久前学习 TensorFlow 的一个想法，年尾翻到，简要 finish 一下这个 idea，属于一种临时简要的探索实践。&lt;/p&gt;
+
+&lt;h1 id=&quot;heading-背景&quot;&gt;背景&lt;/h1&gt;
+
+&lt;p&gt;PS：&lt;a href=&quot;https://tensorflow.google.cn/learn?hl=zh-cn&quot;&gt;什么是 TensorFlow？&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;TensorFlow 里面有个图计算，先编排好计算流程，最后点执行直接渲染节点数据。我觉得这种功能可以用 Java 实现，于是就简单写了这个应用。&lt;/p&gt;
+
+&lt;p&gt;下面我们来简单看下图计算模型是怎么样的渲染流程：&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-图计算&quot;&gt;图计算&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;如下有计算模型&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12335286877/e538/3808/de63/9d9bbe5efe132a20b6e26f7019f19b30.png&quot; alt=&quot;计算模型&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;getFive 渲染流程&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;getFive 的时候，会回溯计算 five 需要的值 second 和 fourth，
+发现 second 的值需要通过 first、origin2 计算，origin2 是已知的值，
+然后需要计算 first = origin1 + origin2，然后 second = first + origin2
+依次回溯递推，依次将 first、second、third、fourth、five 全部计算出来，并赋值。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12335286883/08c8/6cd1/27ec/582cd32d1e65925e4b70bbe3184310b2.png&quot; alt=&quot;getFive&quot; /&gt;&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;p&gt;通过 getFive 的动作，我们发现原来的模型被渲染成了下面这样。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12335289339/0dfa/2eeb/8947/798876c93c9c78e9c5eb0f9b46bbe258.png&quot; alt=&quot;getFiveFinish&quot; /&gt;&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;p&gt;当节点被计算赋值后（变成绿色的那种）就可以直接被使用，如上，再 getSix 时候，直接可以根据 third 的值进行计算。&lt;/p&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;PS： 那这种模型是否可用于业务代码呢？
+1、复杂业务代码组装（过程变量可复用，自动化执行需要的步骤）
+2、构建业务上下文，用于复杂业务处理支撑
+3、对外提供简化版业务上下文，调用方按需直接获取，依赖按需加载，降低编码复杂度
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h1 id=&quot;heading-java-实现并应用&quot;&gt;Java 实现并应用&lt;/h1&gt;
+
+&lt;p&gt;本来是想模拟 lombok 实现静态代码生成注入，这样可读性和性能会更好，不过先简单实现，后续有时间再研究和优化。&lt;/p&gt;
+
+&lt;p&gt;代码只有一两百行，感兴趣参见： &lt;a href=&quot;https://github.com/petterobam/TensorFlow-Context&quot;&gt;https://github.com/petterobam/TensorFlow-Context&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-依赖&quot;&gt;依赖&lt;/h2&gt;
+
+&lt;div class=&quot;language-xml highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nt&quot;&gt;&amp;lt;dependency&amp;gt;&lt;/span&gt;
+    &lt;span class=&quot;nt&quot;&gt;&amp;lt;groupId&amp;gt;&lt;/span&gt;com.github.petterobam&lt;span class=&quot;nt&quot;&gt;&amp;lt;/groupId&amp;gt;&lt;/span&gt;
+    &lt;span class=&quot;nt&quot;&gt;&amp;lt;artifactId&amp;gt;&lt;/span&gt;tensor-flow-context&lt;span class=&quot;nt&quot;&gt;&amp;lt;/artifactId&amp;gt;&lt;/span&gt;
+    &lt;span class=&quot;nt&quot;&gt;&amp;lt;version&amp;gt;&lt;/span&gt;1.0-SNAPSHOT&lt;span class=&quot;nt&quot;&gt;&amp;lt;/version&amp;gt;&lt;/span&gt;
+&lt;span class=&quot;nt&quot;&gt;&amp;lt;/dependency&amp;gt;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h2 id=&quot;heading-定义计算模型&quot;&gt;定义计算模型&lt;/h2&gt;
+
+&lt;div class=&quot;language-java highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;n&quot;&gt;PS&lt;/span&gt;&lt;span class=&quot;err&quot;&gt;：计算模型定义需要在&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Spring&lt;/span&gt; &lt;span class=&quot;err&quot;&gt;扫包范围&lt;/span&gt;
+
+&lt;span class=&quot;nd&quot;&gt;@Data&lt;/span&gt;
+&lt;span class=&quot;nd&quot;&gt;@EnableTensorFlow&lt;/span&gt;
+&lt;span class=&quot;kd&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;kd&quot;&gt;class&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;TfGetExampleContext&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;origin1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;10&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;origin2&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;20&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;cm&quot;&gt;/**
+     * 本地方法
+     */&lt;/span&gt;
+    &lt;span class=&quot;nd&quot;&gt;@TensorFlowGet&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;type&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ServiceType&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;Local&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;methodName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;add&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;params&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;origin1&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;origin2&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;})&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;first&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;nd&quot;&gt;@TensorFlowGet&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;type&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ServiceType&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;Local&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;methodName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;add&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;params&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;first&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;origin2&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;})&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;second&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;nd&quot;&gt;@TensorFlowGet&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;type&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ServiceType&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;Local&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;methodName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;sub&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;params&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;origin1&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;origin2&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;})&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;third&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;cm&quot;&gt;/**
+     * 静态方法
+     */&lt;/span&gt;
+    &lt;span class=&quot;nd&quot;&gt;@TensorFlowGet&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;type&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ServiceType&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;Static&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;classType&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Math&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;class&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;methodName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;negateExact&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;paramTypes&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;class&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;},&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;params&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;third&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;})&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;forth&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+
+    &lt;span class=&quot;nd&quot;&gt;@TensorFlowGet&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;type&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ServiceType&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;Local&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;methodName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;add&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;params&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;second&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;forth&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;})&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;five&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;cm&quot;&gt;/**
+     * Spring Bean 的方法
+     */&lt;/span&gt;
+    &lt;span class=&quot;nd&quot;&gt;@TensorFlowGet&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;type&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ServiceType&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;Spring&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;classType&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;TfGetExampleService&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;class&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;methodName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;calculate1&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;params&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;third&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;})&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;six&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;nd&quot;&gt;@TensorFlowGet&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;type&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ServiceType&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;Spring&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;springName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;tfGetExampleService&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;methodName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;calculate2&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;params&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;third&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;})&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;seven&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;cm&quot;&gt;/**
+     * 自身入参
+     */&lt;/span&gt;
+    &lt;span class=&quot;nd&quot;&gt;@TensorFlowGet&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;type&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ServiceType&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;Spring&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;springName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;tfGetExampleService&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;methodName&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;&quot;fetchOrigins&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;params&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;this&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;})&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;private&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Map&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;String&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Object&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;originDatas&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+
+    &lt;span class=&quot;kd&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;nf&quot;&gt;add&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;b&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+        &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;a&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;==&lt;/span&gt; &lt;span class=&quot;kc&quot;&gt;null&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;?&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;0&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;b&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;==&lt;/span&gt; &lt;span class=&quot;kc&quot;&gt;null&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;?&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;0&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;b&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+
+    &lt;span class=&quot;kd&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;nf&quot;&gt;sub&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;c&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;b&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+        &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;c&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;==&lt;/span&gt; &lt;span class=&quot;kc&quot;&gt;null&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;?&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;0&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;c&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;-&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;b&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;==&lt;/span&gt; &lt;span class=&quot;kc&quot;&gt;null&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;?&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;0&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;b&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+
+&lt;span class=&quot;nd&quot;&gt;@Component&lt;/span&gt;
+&lt;span class=&quot;kd&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;kd&quot;&gt;class&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;TfGetExampleService&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;nf&quot;&gt;calculate1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+        &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kc&quot;&gt;null&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;==&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+            &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;0&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+        &lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+        &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;*&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;*&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;nf&quot;&gt;calculate2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+        &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kc&quot;&gt;null&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;==&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+            &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;0&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+        &lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+        &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;val&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+    &lt;span class=&quot;kd&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Map&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;String&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Object&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;nf&quot;&gt;fetchOrigins&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;TfGetExampleContext&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+        &lt;span class=&quot;n&quot;&gt;Map&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;String&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Object&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;res&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;HashMap&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;gt;();&lt;/span&gt;
+        &lt;span class=&quot;n&quot;&gt;res&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;origin1&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getOrigin1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+        &lt;span class=&quot;n&quot;&gt;res&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;origin2&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getOrigin2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+        &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;res&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+    &lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h2 id=&quot;heading-如何使用&quot;&gt;如何使用？&lt;/h2&gt;
+
+&lt;p&gt;示例： &lt;a href=&quot;http://127.0.0.1:7600/test/tf/context?origin1=87&amp;amp;origin2=23&quot;&gt;http://127.0.0.1:7600/test/tf/context?origin1=87&amp;amp;origin2=23&lt;/a&gt;&lt;/p&gt;
+
+&lt;div class=&quot;language-java highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nd&quot;&gt;@RequestMapping&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;/test/tf/context&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt;
+&lt;span class=&quot;kd&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Object&lt;/span&gt; &lt;span class=&quot;nf&quot;&gt;testTfContext&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;origin1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Integer&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;origin2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;kd&quot;&gt;throws&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;InstantiationException&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;IllegalAccessException&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;Map&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;String&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Object&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;res&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;HashMap&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;gt;();&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;TfGetExampleContext&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;TensorFlowUtil&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;fetchTensorFlowContext&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;TfGetExampleContext&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;class&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;setOrigin1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;origin1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;setOrigin2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;origin2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;Map&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;String&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Object&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;HashMap&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;gt;();&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;five&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getFive&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;first&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getFirst&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;second&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getSecond&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;third&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getThird&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;seven&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getSeven&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;fourth&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getForth&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;six&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getSix&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;originDatas&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getOriginDatas&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;data1&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;res1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+
+    &lt;span class=&quot;n&quot;&gt;TfGetExampleContext&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;TensorFlowUtil&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;fetchTensorFlowContext&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;TfGetExampleContext&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;class&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;setOrigin2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;origin1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;setOrigin1&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;origin2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;Map&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;String&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Object&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;HashMap&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;gt;();&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;five&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getFive&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;first&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getFirst&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;second&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getSecond&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;third&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getThird&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;seven&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getSeven&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;fourth&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getForth&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;six&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getSix&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;originDatas&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;context2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;getOriginDatas&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;());&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;res&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;put&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;data2&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;res2&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;n&quot;&gt;log&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;na&quot;&gt;info&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;&quot;TensorFlowGet for Context finish！&quot;&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;);&lt;/span&gt;
+    &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;res&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;;&lt;/span&gt;
+&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h2 id=&quot;heading-计算结果&quot;&gt;计算结果&lt;/h2&gt;
+
+&lt;div class=&quot;language-json highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;data2&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;six&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;262144&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;third&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;64&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;originDatas&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+            &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;origin2&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;23&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+            &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;origin1&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;87&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;},&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;seven&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;192&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;fourth&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;-64&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;five&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;69&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;first&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;110&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;second&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;133&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;},&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;data1&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;six&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;-262144&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;third&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;-64&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;originDatas&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+            &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;origin2&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;87&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+            &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;origin1&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;23&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;},&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;seven&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;-192&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;fourth&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;64&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;five&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;261&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;first&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;110&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;&quot;second&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;197&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;示例 - data1&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12344870473/0ce2/f2f5/b735/f8dd5fc599aa91b5f09e5214e69caa43.png&quot; alt=&quot;示例1&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;示例 - data2&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12344879560/dbbd/8aa9/764d/62baa856e7df65bddad0b9425ecdb39b.png&quot; alt=&quot;示例2&quot; /&gt;&lt;/p&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="TensorFlow" /><category term="图计算" /><category term="复杂业务上下文" /><summary type="html">名为【仿TensorFlow懒执行编程和注解自编排】，在我的个人代办里面。 依稀记得是很久前学习 TensorFlow 的一个想法，年尾翻到，简要 finish 一下这个 idea，属于一种临时简要的探索实践。</summary></entry><entry><title type="html">【专题】应用计数案例归纳和总结</title><link href="blog/2021/12/20/some-app-scene-count/" rel="alternate" type="text/html" title="【专题】应用计数案例归纳和总结" /><published>2021-12-20T00:00:00+00:00</published><updated>2021-12-20T00:00:00+00:00</updated><id>/blog/2021/12/20/some-app-scene-count</id><content type="html" xml:base="/blog/2021/12/20/some-app-scene-count/">&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;这是一次公司内的分享，个人感觉普适性应该比较高，这里分享下~
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h2 id=&quot;heading-需要讨论的点&quot;&gt;需要讨论的点&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;h3 id=&quot;heading-谈到计数我们会讨论什么&quot;&gt;谈到计数，我们会讨论什么？&lt;/h3&gt;
+&lt;/blockquote&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;高并发&lt;/li&gt;
+  &lt;li&gt;实时性&lt;/li&gt;
+  &lt;li&gt;准确性&lt;/li&gt;
+  &lt;li&gt;真实性&lt;/li&gt;
+  &lt;li&gt;一次性&lt;/li&gt;
+  &lt;li&gt;有效性&lt;/li&gt;
+  &lt;li&gt;复用性&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;blockquote&gt;
+  &lt;h3 id=&quot;heading-我们需要从一些点来切入&quot;&gt;我们需要从一些点来切入&lt;/h3&gt;
+&lt;/blockquote&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;高低并发与否&lt;/li&gt;
+  &lt;li&gt;是否允许轻微误差&lt;/li&gt;
+  &lt;li&gt;最小业务维度内是否可重复&lt;/li&gt;
+  &lt;li&gt;是否双向计数&lt;/li&gt;
+  &lt;li&gt;虚拟计数&lt;/li&gt;
+  &lt;li&gt;是否一次性可消除&lt;/li&gt;
+  &lt;li&gt;是否受历史累计影响&lt;/li&gt;
+  &lt;li&gt;如何复用计数能力&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2 id=&quot;heading-示例展开以点带面&quot;&gt;示例展开，以点带面&lt;/h2&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;个人以在云音乐接触或了解过的一些计数场景，这里抛转引玉，和大家一起讨论一下。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12217016552/1970/1c89/cb21/58bfa00e0200dd218fb2ede41b9af6f3.png&quot; alt=&quot;播放数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-播放&quot;&gt;播放&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;特征：高并发、可重复、单向计数、实时级&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12171217718/20f7/9277/5fc1/27d973972604186c613847a38d7beff4.png&quot; alt=&quot;播放数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;解决方向：聚合处理、批量处理&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;不同数据层次或存储介质，流量承受能力不同。
+网关 - 消息 - 缓存 - 数据库
+
+播放本是一个可能发生高并发的事件，解决这类计数问题主要两个方向：
+1、加快单元事件处理速度 ———— 拆分处理（一件事拆成多个步骤）
+2、减少底层存储介质访问频率 ———— 聚合处理（多个事结果汇总）
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;云音乐内部提供了类似能力的成熟工具&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;略。&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;播放日志的常规处理流程或者步骤&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;由于播放行为的可重复性和操作简单性，且具有极大的并发性，目前成熟的做法基本是：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;记录不入库，或仅日志记录（播放日志）或存入搜索索引平台（比如 ES）&lt;/li&gt;
+  &lt;li&gt;计数二次分发（消息），且通过缓存层聚合，定时 hash 入库。&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;1、搜索索引平台，是成熟的大数搜索体系。比如日志的 ELK，一些公司也会自研搜索平台。
+2、消息二次分发，可以让并发在一定范围更加均匀，抚平高并发突刺；消息也可以实现一定的可靠性。
+3、缓存层聚合，可以极大减少数据库访问，提升存储性能；由于缓存层可靠性不够稳定，最好实现冷备或备用缓存。
+4、hash 入库，服务器（消费者）通常通过计数表均衡字段选择消费，保证单台服务器处理的计数数据落到同一个数据库。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12231503298/2a35/2bfc/f5a6/af66ee34d5f9b6ee9e72be3ea41cb779.png&quot; alt=&quot;播放日志处理流程&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;扩展：去噪&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;同一时刻，同一用户，同一视频，同一机器，产生了大量播放行为。（重复日志）
+同一时间，同一用户，同一视频，不同机器，产生了大量播放行为。（反作弊）
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12199302334/5b5c/4a66/3c52/78aaa220649c3b677ab2631485a12b46.png&quot; alt=&quot;app-play-count-duplicate-deal.png&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;真实计数和展示计数&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;业务初期由于流量不足，为了快速增长或吸引用户，通常都会做特殊的展示计数逻辑，即 Mock 计数。
+新人为了扶持流量或 Buffer 加持也可能会采用 Mock 计数来增长展示计数。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;一般 Mock 计数有如下类似的模式：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;展示计数给个随机初始计数，或算法定时计算随机给予展示计数一个增量扶持计数&lt;/li&gt;
+  &lt;li&gt;增量展示计数=增量真实计数 * 因子&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;不言而喻，【增量展示计数=增量真实计数 * 因子】更自然，因此很多文章做在因子上：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;因子=随机可选值&lt;/li&gt;
+  &lt;li&gt;因子=fn(时间变量)&lt;/li&gt;
+  &lt;li&gt;因子=fn(真实计数总量，时间变量)&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;由于，【增量真实计数】在固定时间窗内总数有不确定性，因此有一定的自然度，所以以上策略基本没有太大差异。&lt;/p&gt;
+
+&lt;p&gt;PS：不过随着时间的增长，因子的作用会越来越小，其实可以使用对数函数，让因子结果显得更自然。&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-点赞收藏数&quot;&gt;点赞、收藏数&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;特征：实时级、双向计数、不可重复、允许轻微误差&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12183084548/7964/b354/5f25/ab34d022bf5d6cee9290e29ee2eb536d.png&quot; alt=&quot;点赞收藏数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;用户行为的触发难度决定表现模式&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;1、某种用户行为触发越简单，其越容易发生，产生的流量越大，同样并发级也越高
+2、某种用户行为可重复性越高，实现难度越低，越有可能产生大流量，同样并发级也越高
+3、某种用户行为产生的利益越高，越有可能被作弊，越有可能产生大流量，同样并发级也越高
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12182515918/0d92/6fcd/c6f3/3a31cc07a12abbc67dcd155471c32332.png&quot; alt=&quot;用户行为触发难度-并发级&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;用户维度通用计数存储结构&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12183563480/72aa/3ee4/f12c/979af5e30002bea50eda3a3723fbaba9.png&quot; alt=&quot;用户维度行为记录通用存储&quot; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12183563481/2f34/f4da/8ff7/9d44118ef7e423c34b7e71158b0ad6f3.png&quot; alt=&quot;用户维度行为计数通用存储&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;用户互动行为通用计数能力复用&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12183946784/5f61/7563/a509/97eb9f8856173c781983180484f977ca.png&quot; alt=&quot;用户互动行为通用能力复用&quot; /&gt;&lt;/p&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;1、存储结构复用
+2、Dao层逻辑复用（动态表）
+3、消息逻辑复用（动态消息）
+4、前后流程控制复用（入参控制）
+    1）同时记录和计数
+    2）先记录，异步计数
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;目前复用此能力的服务有：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;SDK 方向（本地化）： 用户行为关系业务领域服务SDK&lt;/li&gt;
+  &lt;li&gt;API/RPC 方向（服务化）： 互动中台接入文档&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h3 id=&quot;heading-评论数&quot;&gt;评论数&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;特征：即时级、可重复、不允许误差、双向计数&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12171219513/f235/ce52/22fa/7a6f6e3fbfe6e42bdeb0e034dfecf948.png&quot; alt=&quot;评论数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;评论不仅是一种交互行为，还是一种资源&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;language-sql highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;err&quot;&gt;评论虽然是作为一种附属资源，但却拥有很多资源自身的独立业务。&lt;/span&gt;
+&lt;span class=&quot;err&quot;&gt;除了普通的计数，还有其他相关业务计数。&lt;/span&gt;
+&lt;span class=&quot;c1&quot;&gt;------------------------------------------------------------&lt;/span&gt;
+&lt;span class=&quot;err&quot;&gt;由于评论是一种计数，所见即所得，评论数对应会展示对应数量的评论。&lt;/span&gt;
+&lt;span class=&quot;c1&quot;&gt;------------------------------------------------------------&lt;/span&gt;
+&lt;span class=&quot;err&quot;&gt;由于评论还带状态，我们初略分为：所有人可见、仅自见可见&lt;/span&gt;
+&lt;span class=&quot;err&quot;&gt;故，某资源评论数&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;err&quot;&gt;所有人可见评论数&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;err&quot;&gt;仅自见可见评论数&lt;/span&gt;
+
+&lt;span class=&quot;err&quot;&gt;评论计数表结构：略&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;heading-分享数&quot;&gt;分享数&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;特征：实时级一般、可重复、允许误差、单向计数&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12171218629/4133/7554/7a90/111a59d6ee8318dcad323813785d8624.png&quot; alt=&quot;分享数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;普通却不可少，有潜力却没机会&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;分享是产品借助流量传播的重要渠道，是所有互动里面必不可少的环节。
+-----------------------------------------------
+我们来看下分享这个交互的表面优势：
+1、人人都爱分享，这个在社交里面是刚需
+2、分享可以新增流量引入，增加曝光，造成更多的分享
+3、分享可以重复，重复可以造成更多的流量，站内、微信、微博...
+-----------------------------------------------
+但是，分享没有优势基因：
+1、分享是跨 APP 的，难以打破这种断层般体验感
+2、分享比较隐私，操作会打断体验，触发成本比较高
+3、分享不能做为激励指标，由于是跨 APP 操作，很难确定有效性
+    PS：如果作为激励指标，由于它的重复性和跨APP操作，无法感知作弊，很容易被刷。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;heading-我的作品数&quot;&gt;我的作品数&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;特征：即时级、双向计数、不允许误差、多状态&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12171220115/9a97/94a5/5bd4/43243e7967b5dff197694f876746ac37.png&quot; alt=&quot;作品数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;贯穿整个产品的生命周期&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;作品数记录着作品的生命周期指标，影响它变化的因素非常多样：
+1、从作品发布后经历 反垃圾、人工审核 到确定可见性后
+2、后续还会碰到用户主动删除
+3、用户主动修改可见性
+4、政策或突发事件导致重新审核导致下架
+5、其他影响作品状态的因素
+
+内容为王的当前，创作者体验是产品出位的重点：
+1、作品数对于创作者是一种敏感性数据，如果出现误差会引起负反馈。
+2、作品数对于客态访问者，如果出现不一致会引起产品信任危机。
+3、作品数对于统计数据，如果作为激励或指标排名，会引起客诉。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;云音乐产品的优势&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;云音乐相比于微信或微博，能够做出层次更加丰富的社交体验。
+想要做出更丰富的社交体验，则需要做出更多层次的隐私权限。
+
+Mlog 产品计数层次
+1、NomalStatusCount（所有人可见）
+2、OnlySelfSeeCount（仅自见，反垃圾导致）
+3、UserDeleteCount（自己删除）
+
+动态产品的计数层次
+1、所有人可见
+2、好友可见
+3、仅粉丝可见
+4、仅圈子可见
+3、仅自见可见
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;多层次的隐私权限结构设计&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12197038223/82f7/6204/a806/369a0b990bc2e0704c76ed29e9374cc9.png&quot; alt=&quot;作品计数表通用结构设计&quot; /&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-话题参与人数&quot;&gt;话题参与人数&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;特征：实时性低、单向计数、允许误差&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12171218632/1eaf/6d53/964b/84768410c8ea8e4a8be41f33df5693e8.png&quot; alt=&quot;话题参与人数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;同样是作品产生的计数，却地位不同&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;某用户在某个话题下发布了作品，则认为该用户参与了此话题。
+同样是作品发布产生的计数，其准确性、实时性却并不显得和作品数这般重要。
+1、参与人数是单向计数，只能单向积累，作品状态变化不会影响计数。
+2、话题参与人数并不是一个敏感指标，关注的用户不多。
+3、话题参与人数只是一个参考数据，不能关键性影响话题本身的热度。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;heading-消息数红点计数&quot;&gt;消息数、红点计数&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;特征：即时级、一次性、单向计数&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12171219517/a54a/1fc1/f875/779bec6221ef8afa0ab67493b45d9182.png&quot; alt=&quot;消息&amp;amp;红点计数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;一次性特征的计数业务&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;红点或数字气泡或者特殊引导属于一次性计数业务。
+目标：引流、引导业务
+特征：只要用户曝光过，就清零。
+-----------------------------------------
+计数仅单纯累加模式，清除用拉模式直接归零。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;消息私信数（半一次性）&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12198923227/ab6b/7219/d2c7/00545536041beb02c39ca22d699bcabb.png&quot; alt=&quot;私信业务计数流程&quot; /&gt;&lt;/p&gt;
+
+&lt;div class=&quot;language-sql highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;err&quot;&gt;、&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;One&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;to&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;One&lt;/span&gt; &lt;span class=&quot;err&quot;&gt;的私信计数主表（一次性特征）&lt;/span&gt;
+&lt;span class=&quot;err&quot;&gt;略&lt;/span&gt;
+
+&lt;span class=&quot;mi&quot;&gt;2&lt;/span&gt;&lt;span class=&quot;err&quot;&gt;、用户私信总计数表（普通双向计数表，用户维度低并发）&lt;/span&gt;
+&lt;span class=&quot;err&quot;&gt;略&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;动态红点计数（一次性）&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;用户维度的持久化缓存（redis）—— event_redis_count_key
+1、业务 1： 动态流推荐数据，单纯累加 event_redis_count_key 缓存计数
+2、业务 2： 共鸣匹配推荐数据，单纯累加 event_redis_count_key 缓存计数
+3、业务 3： 音乐人新歌提醒，单纯累加 event_redis_count_key 缓存计数
+4、业务 n： xxx，单纯累加 event_redis_count_key 缓存计数
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12199166851/fc90/0fdc/e5aa/6f43e3e0032fc8b6737f6e04754b0b77.png&quot; alt=&quot;动态红点计数流程&quot; /&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;heading-热榜点击数&quot;&gt;热榜点击数&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;特征：实时级、高并发、单向计数、实时排序&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p5.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12171220113/9f1e/ec13/2a4e/c2b68753555f5098f59ed4937f85e61c.png&quot; alt=&quot;热榜点击数雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;时间窗口区计数缓存&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;热度计数最重要的就是规避历史高热度的累积资源，涉及到计数更新的问题
+1、如何淘汰现在已经不热了的历史热度资源（范围计数 -&amp;gt; 时间窗口计数）
+2、如何做到快速排序（维护时间窗口计数排序列表）
+3、如何做到时间窗计数的连贯性（分片粒度+分段窗口）
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12222336930/85c5/c694/1c17/0fdb01b1cb90713139f580010f5b17a4.png&quot; alt=&quot;时间窗计数流程&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;异化计数： 话题热度&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;若将话题点击数改成话题热度，那么只需要一个增量的公式。
+将点击数累积转化成热度值累积，则变成实时话题热度排行榜的需求。
+而上述就是一种异化计数。
+热度公式可以类似于： hotScore = clickCount * (100 / totalCount) + x
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;heading-听歌记录数&quot;&gt;听歌记录数&lt;/h3&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;高并发、实时性低、可重复、允许误差&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12217037530/c599/962f/3764/79c926db7da565968c0196cef7701172.png&quot; alt=&quot;听歌总时长雷达图&quot; /&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;BI 处理或缓存延迟处理&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;时间和准确性要求低的情况，基本可以延迟甚至离线处理。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://p6.music.126.net/obj/wonDlsKUwrLClGjCm8Kx/12217858178/fbf6/6395/0795/09f73099958ed1e6f14d4f7201199977.png&quot; alt=&quot;用户听歌排行计数流程&quot; /&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;heading-思考&quot;&gt;思考&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;思考与应用&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;这里有几个现想的需求，大家可以思考下，可以看下他们分别归属于哪一类：&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;动态需要开发专题，专题有订阅的功能，订阅这块的计数如何设计？&lt;/li&gt;
+  &lt;li&gt;云圈广场需要在云圈龙珠上展示每个圈子圈内所有未读的消息数，这块需要如何设计？&lt;/li&gt;
+  &lt;li&gt;云音乐要开发听歌沉浸时间的需求，需要统计听歌时长，并且出用户维度月报、周报听歌时长分析报告，如何设计？&lt;/li&gt;
+  &lt;li&gt;云音乐需要开发实时活跃歌曲在线听榜单，如何设计？&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2 id=&quot;heading-结语&quot;&gt;结语&lt;/h2&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;什么是计数？
+
+计数一般是针对资源附加属性，而资源涉及到方方面面，
+它可以是用户产生的内容（我的作品数），
+也可以是内容的附加描述（视频的播放数、点赞数），
+也可以是一种产品描述（我的听歌总数），
+甚至可以是一种异化的计数（我的听歌时长），
+抑或是描述资源间的关系指标（我的好友数、关注我的人数）
+
+我们发现，应用内的一切对象或元素（meta）都可以成为一种资源。
+PS：用户是不是一种资源？ ———— 是的，用户也是一种资源，是一种特殊的资源。
+
+这里，我们将计数异化定义下：一切累积效应的数字，可以认为是某种资源的计数。
+它承担着重要的故事讲述能力。
+首先，它显而易见的向用户传达，这个数字不是一蹴而就的，是慢慢积累的。
+其次，它告诉用户：
+  你这个人火不火，看你的粉丝数。
+  你这个作品好不好，看你的播放数、点赞数。
+  你这个产品优不优秀，看用户总数、使用时长、总活跃度。
+  你这个应用热不热，看下载数、讨论热度。
+
+我们做一个功能模块或产品内容，若给用户传达的累积量化指标很少。
+用户不会理解这个产品的故事，他们就不会用时间去买单。
+
+我们可以认为，计数是荣誉、成就感、归属感、标杆、方向、品牌图腾。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;用户心智&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;div class=&quot;highlighter-rouge&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;当用户开始关注这些数据，被这些数据引导行为，并开始为这些数据买单时；随之而来的就是用户心智。
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;</content><author><name>欧阳Boy_Petter</name><email>1460300366@qq.com</email></author><category term="计数" /><category term="高并发" /><category term="通用性" /><summary type="html">这是一次公司内的分享，个人感觉普适性应该比较高，这里分享下~</summary></entry></feed>

@@ -1,0 +1,169 @@
+/* timeline */
+
+
+#content article .entry-content p a {
+    color: #8f2f1b;
+}
+.point-time {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    top: 9px;
+    left: 40px;
+    background: #c54a2b;
+    margin-left: -4px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px #f4efe6;
+}
+
+.point1 {
+    background-color: #c54a2b;
+}
+
+.point2 {
+    background-color: #31574d;
+}
+
+.point3 {
+    background-color: #b28b2e;
+}
+
+.point4 {
+    background-color: #6d4f67;
+}
+
+.point5 {
+    background-color: #43586b;
+}
+
+.archive {
+
+}
+
+.archive a {
+    font-size: 18px;
+
+    color: #211f1a;
+}
+
+.archive a:hover {
+    color: #8f2f1b;
+}
+
+.archive span {
+    font-size: 10px;
+}
+
+.archive {
+    position: relative;
+}
+
+.archive > h3 {
+    height: 20px;
+    line-height: 30px;
+    text-align: left;
+    font-size: 1.4em;
+    color: #211f1a;
+    padding: 10px;
+    border-bottom: 2px solid #211f1a;
+}
+
+.archive section {
+
+    position: relative;
+}
+
+.archive section:before {
+    content: "";
+    width: 5px;
+    top: 17px;
+    bottom: -35px;
+    left: 40px;
+    background: #d4c9ba;
+    position: absolute;
+}
+
+.archive section:last-child:before {
+    display: none;
+}
+
+.archive section time {
+    display: block;
+    position: absolute;
+}
+
+.archive section time > span {
+    display: block;
+    text-align: right;
+}
+
+.archive section aside {
+    color: #514b43;
+    margin-left: 60px;
+
+}
+
+.archive section .brief {
+    color: #9f9f9f;
+}
+
+.life-news-body img {
+    width: auto;
+    max-width: min(100%, 280px);
+    max-height: 260px;
+    margin: 7px 8px 7px 0;
+
+    object-fit: cover;
+    vertical-align: middle;
+
+    border-radius: 2px;
+    box-shadow: 4px 4px 0 rgba(33, 31, 26, .08);
+}
+
+.life-news-body pre {
+    overflow: auto;
+
+    margin: 14px 0;
+    padding: 16px 18px;
+
+    color: #f1e8dc;
+    border: 1px solid rgba(197, 74, 43, .26);
+    border-radius: 2px;
+    background: #1b211f;
+    white-space: pre-wrap;
+    font-family: 'Ubuntu Condensed', 'PingFang SC', sans-serif;
+    font-size: .92rem;
+    line-height: 1.7;
+}
+
+.archive section aside > span:first-of-type,
+.archive section time span {
+    color: #8d8377;
+    font-family: 'Ubuntu Condensed', 'PingFang SC', sans-serif;
+    letter-spacing: .04em;
+}
+
+@media (max-width: 640px) {
+    .archive a {
+        font-size: 16px;
+    }
+
+    .archive section aside {
+        margin-left: 52px;
+    }
+
+    .archive section:before,
+    .point-time {
+        left: 28px;
+    }
+
+    .life-news-body img {
+        max-width: 42vw;
+        max-height: 180px;
+    }
+
+    .archive section aside > span:first-of-type {
+        display: none;
+    }
+}
